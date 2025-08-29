@@ -1,0 +1,5 @@
+{
+  "name": "Calculadora de DPI para Escaneo",
+  "description": "Una aplicación web para calcular la resolución de escaneo (DPI) necesaria para imprimir una imagen a un tamaño y calidad específicos. Basado en el tamaño original, el tamaño final deseado y el DPI de impresión.",
+  "requestFramePermissions": []
+}
